@@ -1,0 +1,36 @@
+# Core data handling
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine learning
+scikit-learn
+xgboost
+lightgbm
+imbalanced-learn
+
+# Explainability
+shap
+
+# Dataset loading
+ucimlrepo
+openpyxl
+xlrd
+
+# Model saving/loading
+joblib
+
+# Notebook environment
+jupyter
+notebook
+ipykernel
+
+# Streamlit app
+streamlit
+
+# Utilities
+scipy
