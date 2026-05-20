@@ -1,0 +1,25 @@
+project:
+  name: credit_risk_prediction
+  target: TARGET
+  id_column: SK_ID_CURR
+
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+
+artifacts:
+  model: models/best_model.joblib
+  metadata: models/model_metadata.json
+
+reports:
+  model_comparison: reports/model_comparison.csv
+  top_features: reports/top_features.csv
+  test_predictions: reports/test_predictions.csv
+
+training:
+  validation_size: 0.2
+  random_state: 42
+  default_models:
+    - xgboost
+    - hist_gradient_boosting
+  include_side_tables: true

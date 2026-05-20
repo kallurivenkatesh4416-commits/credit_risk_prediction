@@ -17,6 +17,7 @@ imbalanced-learn
 shap
 
 # Dataset loading
+kagglehub
 ucimlrepo
 openpyxl
 xlrd
