@@ -1,0 +1,29 @@
+{
+  "created_at_utc": "2026-05-20T05:48:55.834559+00:00",
+  "raw_data_dir": "C:\\Users\\VENKATESH\\Finance_domain\\credit_risk_prediction\\data\\raw",
+  "include_side_tables": true,
+  "best_model": "xgboost",
+  "validation_metrics": {
+    "roc_auc": 0.787982040401171,
+    "average_precision": 0.2861139743321485,
+    "threshold": 0.15940384566783905,
+    "accuracy": 0.8601369038908672,
+    "precision": 0.27651468600221213,
+    "recall": 0.45317220543806647,
+    "f1": 0.343459013891009,
+    "true_negative": 50651,
+    "false_positive": 5887,
+    "false_negative": 2715,
+    "true_positive": 2250,
+    "model": "xgboost"
+  },
+  "threshold": 0.15940384566783905,
+  "risk_band_example": "Low",
+  "feature_count": 1256,
+  "training_rows": 307511,
+  "test_rows": 48744,
+  "positive_rate": 0.08072881945686496,
+  "comparison_report": "C:\\Users\\VENKATESH\\Finance_domain\\credit_risk_prediction\\reports\\model_comparison.csv",
+  "feature_importance_report": "C:\\Users\\VENKATESH\\Finance_domain\\credit_risk_prediction\\reports\\top_features.csv",
+  "test_prediction_report": "C:\\Users\\VENKATESH\\Finance_domain\\credit_risk_prediction\\reports\\test_predictions.csv"
+}
